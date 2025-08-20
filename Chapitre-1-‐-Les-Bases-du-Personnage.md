@@ -1,6 +1,7 @@
 Ce premier chapitre est utilisé pour présenter quelques concepts de base qui concernent tous les personnages.  Tout d'abord, vous aurez ici une explication claire de la façon dont les caractéristiques primaires fonctionnent et ce qu'elles signifient. Ensuite, des explications sur les points de vie et autres données importantes concernant votre personnage vous seront données. Le concept et tous les détails de l'alignement seront également présentés. Le chapitre termine avec la création et la progression des personnages, incluant tous les détails sur les points d'expérience.
 
-# Les caracteristiques primaires
+# La constitution physique et psychique
+Les caracteristiques primaires
 Chaque caractéristique décrit partiellement votre personnage et affecte ses actions.  Les caractéristiques ont toujours leur première lettre en majuscule, sauf coquilles dans le texte!
 
 ## Puissance (PUI)
@@ -68,7 +69,7 @@ Appliquez les instructions suivantes à un grand personnage:
 - Sa portée naturelle pour les attaques de mêlée est de 10 pieds.
 En combat, il occupe une surface de 4 cases (10x10 pieds).
 
-# Points de vie
+## Points de vie
 Les points de vie (PV) représentent la quantité de dégâts (saignements, plaies, contusions, etc.) que vous pouvez subir avant d'en mourir.
 
 Chaque personnage a un score de PV et ce score ne peut en aucun cas être inférieur à 1. Le score représente la valeur maximale du nombre de PV que le personnage possède à tout moment.  En règle générale, la valeur actuelle de PV d'un personnage ne peut pas dépasser son score de PV.  Il pourrait cependant y avoir des exceptions temporaires, comme un effet magique ou autre.
