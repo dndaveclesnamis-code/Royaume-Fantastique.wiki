@@ -1,6 +1,6 @@
 Ce premier chapitre est utilisé pour présenter quelques concepts de base qui concernent tous les personnages.  Tout d'abord, vous aurez ici une explication claire de la façon dont les caractéristiques primaires fonctionnent et ce qu'elles signifient. Ensuite, des explications sur les points de vie et autres données importantes concernant votre personnage vous seront données. Le concept et tous les détails de l'alignement seront également présentés. Le chapitre termine avec la création et la progression des personnages, incluant tous les détails sur les points d'expérience.
 
-# La constitution physique et psychique
+# Les caracteristiques primaires
 Les caracteristiques primaires
 Chaque caractéristique décrit partiellement votre personnage et affecte ses actions.  Les caractéristiques ont toujours leur première lettre en majuscule, sauf coquilles dans le texte!
 
